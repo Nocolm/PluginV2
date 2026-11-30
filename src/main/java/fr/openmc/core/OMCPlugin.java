@@ -57,6 +57,7 @@ import fr.openmc.core.features.quests.QuestProgressSaveManager;
 import fr.openmc.core.features.quests.QuestsManager;
 import fr.openmc.core.features.settings.PlayerSettingsManager;
 import fr.openmc.core.features.shops.managers.ShopManager;
+import fr.openmc.core.features.skills.SkillsManager;
 import fr.openmc.core.features.tickets.TicketManager;
 import fr.openmc.core.features.toor.DiscordLinkManager;
 import fr.openmc.core.features.tpa.TPAManager;
@@ -138,6 +139,7 @@ public class OMCPlugin extends JavaPlugin {
             DreamManager::new,
             MultiBlockManager::new,
             MilestonesManager::new,
+            SkillsManager::new,
             () -> new LeaderBoardManager(),
             () -> new MainMenu(),
             () -> new HologramLoader(),
